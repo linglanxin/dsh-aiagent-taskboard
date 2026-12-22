@@ -83,3 +83,7 @@ powershell -ExecutionPolicy Bypass -File tools\uninstall.ps1
 node test\host.test.mjs     # 事件折叠/状态/耗时/产物/agent 汇总 + 路由 requestBody 回归
 node test\client.test.mjs   # bundle 注册、面板渲染、buildTimeline 布局（窗口裁剪/泳道分行/运行中拉到现在）
 ```
+
+## License
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE)。
